@@ -1,0 +1,10 @@
+/workspaces/my-cloud-shop/CloudShop/obj/Release/net10.0/CloudShop.csproj.AssemblyReference.cache
+/workspaces/my-cloud-shop/CloudShop/obj/Release/net10.0/rpswa.dswa.cache.json
+/workspaces/my-cloud-shop/CloudShop/obj/Release/net10.0/CloudShop.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/my-cloud-shop/CloudShop/obj/Release/net10.0/CloudShop.AssemblyInfoInputs.cache
+/workspaces/my-cloud-shop/CloudShop/obj/Release/net10.0/CloudShop.AssemblyInfo.cs
+/workspaces/my-cloud-shop/CloudShop/obj/Release/net10.0/CloudShop.csproj.CoreCompileInputs.cache
+/workspaces/my-cloud-shop/CloudShop/obj/Release/net10.0/CloudShop.MvcApplicationPartsAssemblyInfo.cache
+/workspaces/my-cloud-shop/CloudShop/obj/Release/net10.0/CloudShop.RazorAssemblyInfo.cache
+/workspaces/my-cloud-shop/CloudShop/obj/Release/net10.0/CloudShop.RazorAssemblyInfo.cs
+/workspaces/my-cloud-shop/CloudShop/obj/Release/net10.0/CloudShop.sourcelink.json
